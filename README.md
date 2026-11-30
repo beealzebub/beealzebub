@@ -12,11 +12,11 @@
  <br>
 
  </summary>
- I am a minor which is obvious so please keep that in mind, anyone above 18+ can intwcaution but please dont make the conversation uncomfortable. Anyone above 25-30+ respectfully dni.
+ $\color{#fc03e8}{\text{I am a minor which is obvious so please keep that in mind,}}$ $\color{#fc03e8}{\text{anyone above 18+ can intwcaution but please dont make the conversation uncomfortable. Anyone above 25-30+ respectfully dni.}}$
 
- I dont add back that many people, mostly because i only add back my irl friends and i just like being by myself, and im pretty used to it. Personally i only add people back if i feel a strong connection towards them or if they're just funny in general, but at the same time i just dislike starting up conversations because its too awkward for me... T-T but no harsh feeling, i encourage people to int to me first (unless im w/ friends) if we have the same interest!
+$\color{#fc03e8}{\text{I dont add back that many people, mostly because i only add back my irl friends and i just like being by myself, and im pretty used to it.}}$ $\color{#d507e8}{\text{Personally i only add people back if i feel a strong connection towards them or if they're just funny in general, but at the same time i just dislike starting up}}$ $\color{#af02d6}{\text{conversations because its too awkward for me... T-T but no harsh feeling, i encourage people to int to me first}}$ $\color{#9700cf}{\text{(unless im w/ friends) if we have the same interest!}}$
  
-Guys i only show my pt tags on my skins, so you can also c*h freely okay! i dont bite
+$\color{#9700cf}{\text{Also i only show my pt tags on my skins, so you can also c*h freely okay! i dont bite}}$
  </details>
 
 
@@ -51,7 +51,7 @@ Guys i only show my pt tags on my skins, so you can also c*h freely okay! i dont
  <br>
 
 </summary>
-  $\color{#7200cf}{\text{brawl stars, welcome home, the beatles, ABBA, mommy longlegs, Aurora Ave., be your own pet, eraserheads, the regrettes, dandys world, little goody two shoes, animal crossing,}}$  $\color{#7200cf}{\text{sky cotl, habromania, idv, empires smp, meleeniacs, beabadoobee, joke skins, AoD fans, ena/dbbq}}$ </details>
+  $\color{#7200cf}{\text{brawl stars, welcome home, the beatles, ABBA, mommy longlegs, Aurora Ave., be your own pet, eraserheads, the regrettes, dandys world,}}$ $\color{#7200cf}{\text{little goody two shoes, animal crossing,}}$  $\color{#7200cf}{\text{sky cotl, habromania, idv, empires smp, meleeniacs, beabadoobee, joke skins, AoD fans, ena/dbbq}}$ </details>
 
 <img width="570"  alt="8499bccd53cc708e1cba8482784b84d8" src="https://github.com/user-attachments/assets/88d2b9f3-9e53-488f-8d89-c9db9a17f15d" />
 
