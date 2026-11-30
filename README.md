@@ -34,7 +34,7 @@ Guys i only show my pt tags on my skins, so you can also c*h freely okay! i dont
  <br>
 
  </summary>
- proshippers, darkshippers, radqueer/supporters, lolicons, shotacons, self harm, ⭐🪽, people who have horrible mental health, transphobes/harassers, weird ass ZenlessZZ fans
+ proshippers, darkshippers, radqueer/supporters, lolicons, shotacons, self harm, ⭐🪽, people who have deteriorating mental health, transphobes/harassers, weird ass ZenlessZZ fans
 </details>
  
 <details>
