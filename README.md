@@ -37,14 +37,15 @@ Guys i only show my pt tags on my skins, so you can also c*h freely okay! i dont
  <br>
 
  </summary>
- tfc area, tadc area, country humans/balls area, crk area, skin shippers, hellaverse (friends are an exception), yumeshippers (friends are an exception), fictkins (friends are an exception)</details>
+  $\color{#af02d6}{\text{tfc area, tadc area, country humans/balls area, crk area, skin shippers, hellaverse (friends are an exception), yumeshippers (friends are an exception), fictkins (friends are an exception)}}$
+</details>
 
  <details>
 <summary>  $\color{#9700cf}{\text{𝘿𝙉𝙄}}$ <img width="29" alt="Alli_Pin-Angry" src="https://github.com/user-attachments/assets/58b880d1-ac94-4a81-a628-23c6defd963d" />
  <br>
 
  </summary>
- proshippers, darkshippers, radqueer/supporters, lolicons, shotacons, self harm, ⭐🪽, people who have deteriorating mental health, transphobes/harassers, weird ass ZenlessZZ fans
+  $\color{#9700cf}{\text{proshippers, darkshippers, radqueer/supporters, lolicons, shotacons, self harm, ⭐🪽, people who have deteriorating mental health, transphobes/harassers, weird ass ZenlessZZ fans}}$
 </details>
  
 <details>
@@ -52,7 +53,7 @@ Guys i only show my pt tags on my skins, so you can also c*h freely okay! i dont
  <br>
 
 </summary>
-brawl stars, welcome home, the beatles, ABBA, mommy longlegs, Aurora Ave., be your own pet, eraserheads, the regrettes, dandys world, little goody two shoes, animal crossing, sky cotl, habromania, idv, empires smp, meleeniacs, beabadoobee, joke skins, AoD fans, ena/dbbq
+  $\color{#7200cf}{\text{brawl stars, welcome home, the beatles, ABBA, mommy longlegs, Aurora Ave., be your own pet, eraserheads, the regrettes, dandys world, little goody two shoes, animal crossing, sky cotl, habromania, idv, empires smp, meleeniacs, beabadoobee, joke skins, AoD fans, ena/dbbq}}$
 </details>
 
 <img width="570"  alt="8499bccd53cc708e1cba8482784b84d8" src="https://github.com/user-attachments/assets/88d2b9f3-9e53-488f-8d89-c9db9a17f15d" />
