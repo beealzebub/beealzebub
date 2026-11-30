@@ -18,6 +18,15 @@
 Guys i only show my pt tags on my skins, so you can also c*h freely okay! i dont bite
  </details>
 
+
+ <details>
+<summary> 𝙛𝙖𝙣𝙙𝙤𝙢𝙨 𝙞𝙢 𝙞𝙣 (˶ˆᗜˆ˵)
+ <br>
+
+</summary>
+little goody two shoes, welcome home, reverse: 1999, empires smp, avatar (jc), ever after high, pink bxxch club, shadows house, little witch academia, craig of the creek, precure, tadc, litte nightmares, poppy playtime, bendy and the ink machine, violet ever garden, cardcaptor sakura, dhmis, sesame street, the muppet show, harry potter, spider-verse, honkai star rail, zenlesszz, genshin impact, trolls, animal crossing, my friendly neighborhood, bluey, hello puppets, whitepines, idv, hilda, avenue Q, mouthwashing, threadville, ananta, ENA, sea of remnants, popee the performer, date everything, marionetta, clinic of horrors, tawog, sweet tooth, bridgerton, bee and puppycat, aqua teen hunger force, the dark crystal, lalaloopsy, silver palace, KoG, sky cotl, meleeniacs, dandys world, brawl stars, habromania, takopis original sin
+</details>
+
 <img width="570"  alt="8499bccd53cc708e1cba8482784b84d8" src="https://github.com/user-attachments/assets/88d2b9f3-9e53-488f-8d89-c9db9a17f15d" />
 
 <img width="754"  alt="intro 2" src="https://github.com/user-attachments/assets/fb1a19b4-8f25-40ae-8302-729d8b17100a" />
@@ -52,14 +61,5 @@ brawl stars, welcome home, the beatles, ABBA, mommy longlegs, Aurora Ave., be yo
 [<img width="230" alt="staw" src="https://github.com/user-attachments/assets/6fbd1da7-a8c0-47b1-b481-9b8d05d6d35b" />](https://beealzebub.straw.page/)
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31dj3vxlbptx46fpviqbyku7lthi&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ad15cb&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
-
-<details>
-<summary> 𝙛𝙖𝙣𝙙𝙤𝙢𝙨 𝙞𝙢 𝙞𝙣 (˶ˆᗜˆ˵)
- <br>
-
-</summary>
-little goody two shoes, welcome home, reverse: 1999, empires smp, avatar (jc), ever after high, pink bxxch club, shadows house, little witch academia, craig of the creek, precure, tadc, litte nightmares, poppy playtime, bendy and the ink machine, violet ever garden, cardcaptor sakura, dhmis, sesame street, the muppet show, harry potter, spider-verse, honkai star rail, zenlesszz, genshin impact, trolls, animal crossing, my friendly neighborhood, bluey, hello puppets, whitepines, idv, hilda, avenue Q, mouthwashing, threadville, ananta, ENA, sea of remnants, popee the performer, date everything, marionetta, clinic of horrors, tawog, sweet tooth, bridgerton, bee and puppycat, aqua teen hunger force, the dark crystal, lalaloopsy, silver palace, KoG, sky cotl, meleeniacs, dandys world, brawl stars, habromania, takopis original sin
-</details>
-
 
 <img width="3129" alt="allidd" src="https://github.com/user-attachments/assets/0c63179c-ba83-40cc-9971-481a72327e7a" />
