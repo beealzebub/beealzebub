@@ -21,7 +21,7 @@ Guys i only show my pt tags on my skins, so you can also c*h freely okay! i dont
 
 
  <details>
-<summary> 𝙛𝙖𝙣𝙙𝙤𝙢𝙨 𝙞𝙢 𝙞𝙣 (˶ˆᗜˆ˵)
+<summary>  $\color{#d507e8}{\text{𝙛𝙖𝙣𝙙𝙤𝙢𝙨 𝙞𝙢 𝙞𝙣}}$ $\color{#af02d6}{\text{(˶ˆᗜˆ˵)}}$
  <br>
 
 </summary>
@@ -33,14 +33,14 @@ little goody two shoes, welcome home, reverse: 1999, empires smp, avatar (jc), e
 <img width="754"  alt="intro 2" src="https://github.com/user-attachments/assets/fb1a19b4-8f25-40ae-8302-729d8b17100a" />
 
 <details>
-<summary> 𝙞𝙣𝙩𝙬𝙘𝙖𝙧𝙚/𝙘𝙖𝙪𝙩𝙞𝙤𝙣 <img width="29" alt="Alli_Pin-Phew" src="https://github.com/user-attachments/assets/2c9c72c5-a840-4069-9f8f-6a5e53578273" />
+<summary>  $\color{#af02d6}{\text{𝙞𝙣𝙩𝙬𝙘𝙖𝙧𝙚/𝙘𝙖𝙪𝙩𝙞𝙤𝙣}}$ <img width="29" alt="Alli_Pin-Phew" src="https://github.com/user-attachments/assets/2c9c72c5-a840-4069-9f8f-6a5e53578273" />
  <br>
 
  </summary>
  tfc area, tadc area, country humans/balls area, crk area, skin shippers, hellaverse (friends are an exception), yumeshippers (friends are an exception), fictkins (friends are an exception)</details>
 
  <details>
-<summary> 𝘿𝙉𝙄 <img width="29" alt="Alli_Pin-Angry" src="https://github.com/user-attachments/assets/58b880d1-ac94-4a81-a628-23c6defd963d" />
+<summary>  $\color{#9700cf}{\text{𝘿𝙉𝙄}}$ <img width="29" alt="Alli_Pin-Angry" src="https://github.com/user-attachments/assets/58b880d1-ac94-4a81-a628-23c6defd963d" />
  <br>
 
  </summary>
@@ -48,7 +48,7 @@ little goody two shoes, welcome home, reverse: 1999, empires smp, avatar (jc), e
 </details>
  
 <details>
-<summary> 𝙞𝙣𝙩 𝙛𝙧𝙚𝙚𝙡𝙮/𝙚𝙣𝙘𝙤𝙪𝙧𝙖𝙜𝙚 <img width="29" alt="Alli_Pin-Thanks" src="https://github.com/user-attachments/assets/71788958-3cc5-4381-b8df-8cb8e9af2204" />
+<summary>  $\color{#7200cf}{\text{𝙞𝙣𝙩 𝙛𝙧𝙚𝙚𝙡𝙮/𝙚𝙣𝙘𝙤𝙪𝙧𝙖𝙜𝙚}}$ <img width="29" alt="Alli_Pin-Thanks" src="https://github.com/user-attachments/assets/71788958-3cc5-4381-b8df-8cb8e9af2204" />
  <br>
 
 </summary>
