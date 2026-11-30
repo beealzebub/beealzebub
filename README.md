@@ -51,7 +51,7 @@ brawl stars, welcome home, the beatles, ABBA, mommy longlegs, Aurora Ave., be yo
 
 [<img width="230" alt="staw" src="https://github.com/user-attachments/assets/6fbd1da7-a8c0-47b1-b481-9b8d05d6d35b" />](https://beealzebub.straw.page/)
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31dj3vxlbptx46fpviqbyku7lthi&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false&mode=light)](https://github.com/kittinan/spotify-github-profile)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31dj3vxlbptx46fpviqbyku7lthi&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ad15cb&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
 <details>
 <summary> 𝙛𝙖𝙣𝙙𝙤𝙢𝙨 𝙞𝙢 𝙞𝙣 (˶ˆᗜˆ˵)
