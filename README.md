@@ -6,8 +6,9 @@
 
 <img width="750" alt="intro 1" src="https://github.com/user-attachments/assets/18f57f48-5cbc-45ed-869e-8fbb74003e25" />
 
+
 <details>
-<summary> 𝙨𝙝𝙤𝙧𝙩 𝙞𝙣𝙩𝙧𝙤 <img width="29" alt="Alli_Pin-Neutral" src="https://github.com/user-attachments/assets/161fff9a-5b99-466f-9954-7b705f05e30b" />
+<summary>  $\color{#fc03e8}{\text{𝙨𝙝𝙤𝙧𝙩 𝙞𝙣𝙩𝙧𝙤}}$ <img width="29" alt="Alli_Pin-Neutral" src="https://github.com/user-attachments/assets/161fff9a-5b99-466f-9954-7b705f05e30b" />
  <br>
 
  </summary>
