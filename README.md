@@ -4,8 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=bold&duration=5999&pause=1000&color=E129D3&width=435&lines=%22+%F0%9D%99%AC%F0%9D%99%96%F0%9D%99%A9%F0%9D%99%98%F0%9D%99%9D%F0%9D%99%9E%F0%9D%99%A3%F0%9D%99%9C+%F0%9D%99%97%F0%9D%99%A7%F0%9D%99%96%F0%9D%99%AC%F0%9D%99%A1%F0%9D%99%9A%F0%9D%99%A7%F0%9D%99%A8+%F0%9D%99%9B%F0%9D%99%A7%F0%9D%99%A4%F0%9D%99%A2+%F0%9D%99%A9%F0%9D%99%9D%F0%9D%99%9A+%F0%9D%99%97%F0%9D%99%AA%F0%9D%99%A8%F0%9D%99%9D!+%22)](https://git.io/typing-svg)
 
-<img width="750" alt="intro 1" src="https://github.com/user-attachments/assets/18f57f48-5cbc-45ed-869e-8fbb74003e25" />
-
+<img width="748" alt="20261127155854655132extension0" src="https://github.com/user-attachments/assets/35866203-2385-4ff7-8251-888e59de49fc" />
 
 <details>
 <summary>  $\color{#fc03e8}{\text{𝙨𝙝𝙤𝙧𝙩 𝙞𝙣𝙩𝙧𝙤}}$ <img width="29" alt="Alli_Pin-Neutral" src="https://github.com/user-attachments/assets/161fff9a-5b99-466f-9954-7b705f05e30b" />
