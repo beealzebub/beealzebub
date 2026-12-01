@@ -60,4 +60,6 @@ $\color{#9700cf}{\text{Also i only show my pt tags on my skins, so you can also 
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31dj3vxlbptx46fpviqbyku7lthi&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=a917de&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
+[<img width="450" alt="knox nom" src="https://github.com/user-attachments/assets/227e798e-591a-424f-9e76-027a017d5b78" />](https://github.com/Knox-Event) [<img width="459" alt="tempest nom" src="https://github.com/user-attachments/assets/a20439a5-15de-47ae-8cad-885ec9f1ba89" />](https://github.com/THE-TEMPIST)
+
 <img width="3129" alt="allidd" src="https://github.com/user-attachments/assets/0c63179c-ba83-40cc-9971-481a72327e7a" />
