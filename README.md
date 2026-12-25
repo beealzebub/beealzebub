@@ -13,7 +13,7 @@
  </summary>
  $\color{#fc03e8}{\text{I am a minor which is obvious so please keep that in mind,}}$ $\color{#fc03e8}{\text{anyone above 18+ can intwcaution but please dont make the conversation uncomfortable. Anyone above 25-30+ respectfully dni.}}$
 
-$\color{#fc03e8}{\text{I dont add back that many people, mostly because i only add back my irl friends and i just like being by myself, and im pretty used to it.}}$ $\color{#d507e8}{\text{Personally i only add people back if i feel a strong connection towards them or if they're just funny in general, but at the same time i just $\color{#9700cf}{\text{dislike starting up}}$ $\color{#af02d6}{\text{conversations because its too awkward for me... T-T but no harsh feeling, i encourage people to int to me first}}$ $\color{#9700cf}{\text{(unless im w/ friends) if we have the same interest!}}$
+$\color{#fc03e8}{\text{I dont add back that many people, mostly because i only add back my irl friends and i just like being by myself, and im pretty used to it.}}$ $\color{#d507e8}{\text{Personally i only add people back if i feel a strong connection towards them or if they're just funny in general, but at the same time i just}}$ $\color{#9700cf}{\text{dislike starting up}}$ $\color{#af02d6}{\text{conversations because its too awkward for me... T-T but no harsh feeling, i encourage people to int to me first}}$ $\color{#9700cf}{\text{(unless im w/ friends) if we have the same interest!}}$
  
 $\color{#9700cf}{\text{Also i only show my pt tags on my skins, so you can also c*h freely okay! i dont bite}}$
  </details>
